@@ -1,0 +1,32 @@
+        /* កំណត់ទម្រង់ទូទៅរបស់ Menu Bar */
+        .navbar {
+            background-color: #8cb424; /* ពណ៌បៃតងដូចក្នុងរូប */
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+            padding: 5px 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        /* កំណត់ទម្រង់ប៊ូតុង Menu នីមួយៗ */
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-flex;
+            align-items: center;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* បង្កើតផលប៉ះពាល់ (Hover) នៅពេលយកម៉ៅស៍ទៅដាក់ពីលើ */
+        .navbar a:hover {
+            background-color: #72961a;
+            border-radius: 4px;
+        }
+
+        /* និមិត្តសញ្ញា (Icon) តំណាងនៅពីមុខអក្សរ */
+        .icon {
+            margin-right: 8px;
+            font-size: 16px;
+        }
